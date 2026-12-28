@@ -39,9 +39,9 @@ BaselineOfJRPC >> setUpClientDeploymentPackages: spec [
 { #category : #baselines }
 BaselineOfJRPC >> setUpDependencies: spec [
 
-	spec
-		baseline: 'Buoy' with: [ spec repository: 'github://ba-st/Buoy:v8' ];
-		project: 'Buoy-Deployment' copyFrom: 'Buoy' with: [ spec loads: 'Deployment' ]
+  spec
+    baseline: 'Buoy' with: [ spec repository: 'github://ba-st/Buoy:v9' ];
+    project: 'Buoy-Deployment' copyFrom: 'Buoy' with: [ spec loads: 'Deployment' ]
 ]
 
 { #category : #baselines }
